@@ -12,6 +12,8 @@ Import as:
 DynamicMenuModule.forRouter(extras?: DynamicMenuExtras)
 ```
 
+_Types_: [`DynamicMenuExtras`](https://github.com/orchestratora/ngx-dynamic-menu/blob/master/projects/dynamic-menu/src/lib/dynamic-menu-extras.ts#L6)
+
 _`extras.listenForConfigChanges = true` by default_
 
 This will use `Router` from Angular to get router configuration.
@@ -27,6 +29,8 @@ Import as:
 ```ts
 DynamicMenuModule.forRouter(routes: RoutesWithMenu, extras?: DynamicMenuExtras)
 ```
+
+_Types_: [`RoutesWithMenu`](https://github.com/orchestratora/ngx-dynamic-menu/blob/master/projects/dynamic-menu/src/lib/types.ts#L46), [`DynamicMenuExtras`](https://github.com/orchestratora/ngx-dynamic-menu/blob/master/projects/dynamic-menu/src/lib/dynamic-menu-extras.ts#L6)
 
 This will use provided `routes` for menu.
 It is useful if you can resolve your routing configuration Ahead-of-Time
