@@ -27,7 +27,7 @@ However once the module is loaded - menu will be re-built and re-rendered with n
 Import as:
 
 ```ts
-DynamicMenuModule.forRouter(routes: RoutesWithMenu, extras?: DynamicMenuExtras)
+DynamicMenuModule.withRoutes(routes: RoutesWithMenu, extras?: DynamicMenuExtras)
 ```
 
 _Types_: [`RoutesWithMenu`](https://github.com/orchestratora/ngx-dynamic-menu/blob/master/projects/dynamic-menu/src/lib/types.ts#L46), [`DynamicMenuExtras`](https://github.com/orchestratora/ngx-dynamic-menu/blob/master/projects/dynamic-menu/src/lib/dynamic-menu-extras.ts#L6)
