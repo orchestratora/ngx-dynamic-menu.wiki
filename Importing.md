@@ -37,3 +37,7 @@ It is useful if you can resolve your routing configuration Ahead-of-Time
 so your lazy-loaded modules configuration is known at the beginning.
 
 You can use [ng-router-resolver](https://github.com/gund/ng-router-resolver) to get your routing configuration as JSON file.
+
+---
+
+Now you are ready to [render menu](Rendering).
